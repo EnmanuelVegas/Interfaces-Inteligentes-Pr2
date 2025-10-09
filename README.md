@@ -1,20 +1,22 @@
 # Interfaces Inteligentes - Scripts
 
-- Enmanuel Vegas Acosta (alu0101281698)
-- Práctica 2: Scripts movimientos
+- **Enmanuel Vegas Acosta** (alu0101281698)
+- **Práctica 2**: Scripts movimientos
 
 ## Ejercicio 1
 
-Para este ejercicio se creó un Vector3 que contendrá los valores para los 
-3 valores de la gama RGB. Cada 120 frames, se selecciona uno de ellos aleatoriamente y se le cambia su valor. [Ver script](scripts/scripts/ejercicio1.cs)
+Para este ejercicio se creó un Vector3 que contiene los valores para el modelo RGB.
+Cada 120 frames, se selecciona uno de ellos aleatoriamente y se le cambia su valor.
+[Ver script](scripts/scripts/ejercicio1.cs)
 
 ![ejercicio1](./images/ej_1.gif)
 
 ## Ejercicio 2, 3 y 4
 
-Se crean 3 vectores publicos asociados a la esfera y se calculan los valores solicitados en la práctica:
-- **Ejercicio 2**: Magnitud de cada uno de ellos, el ángulo que forman, la distancia entre ambos y saber qué vector está más alto.
-- **Ejercicio 3**: Imprimir la posicion de la esfera.
+Se crean 3 vectores públicos asociados a la esfera y se calculan los valores solicitados en la práctica:
+- **Ejercicio 2**: Magnitud de cada uno de ellos, el ángulo que forman, la distancia entre ambos y saber qué vector está 
+en una posición más alta (tiene una mayor `y`).
+- **Ejercicio 3**: Imprimir la posición de la esfera.
 - **Ejercicio 4**: Determinar la distancia entre la esfera y el cubo inicial.
 
 Para la realización de este ejercicio se han utilizado elementos como `FindWithTag()` `GetComponent<Transform>()` o `transform.position`. [Ver script](scripts/scripts/ejercicio2_3_4.cs)
@@ -35,22 +37,22 @@ Este ejercicio se realiza de manera similar al anterior pero enriqueciendo un po
 
 ## Ejercicio 7
 
-Simplemente seguir la ruta `Edit → Project Settings → Inout Manager → Fire1` y modificar el campo `Positive Button`.
+Simplemente seguir la ruta `Edit → Project Settings → Input Manager → Fire1` y modificar el campo `Positive Button`.
 
 ![ejercicio7](./images/ej_7.png)
 
 ## Ejercicio 8
 
 En este ejercicio se han propuesto 5 casuísticas a estudiar:
-- Duplicar las coordenadas de la dirección del movimiento: El movimiento sigue siendo el mismo pero mucho más pronunciado.
+- **Duplicar las coordenadas de la dirección del movimiento**: El movimiento sigue siendo el mismo pero mucho más pronunciado.
 
-- Duplicar la velocidad manteniendo la dirección del movimiento: El objeto se mueve de una manera mucho más rápida y explosiva.
+- **Duplicar la velocidad manteniendo la dirección del movimiento**: El objeto se mueve de una manera mucho más rápida y explosiva.
 
-- La velocidad que usas es menor que 1: El objeto se mueve en sentido contrario.
+- **La velocidad que usas es menor que 1**: El objeto se mueve en sentido contrario.
 
-- La posición del cubo tiene y>0: La posición es reestablecida a y = 0, al tratarse de una restricción inicial de nuestro script que es forzada de no cumplirse.
+- **La posición del cubo tiene y>0**: La posición es reestablecida a y = 0, al tratarse de una restricción inicial de nuestro script que es forzada de no cumplirse.
 
-- Intercambiar sistema de referencia: Al aplicar el sistema local, el movimiento se aplica según la orientación actual del objeto.
+- **Intercambiar sistema de referencia**: Al aplicar el sistema local, el movimiento se aplica según la orientación actual del objeto.
 En el sistema global, el movimiento se realiza con respecto a los ejes del mundo, sin importar la rotación u orientación del objeto en cuestión.
 
 [Ver script](scripts/scripts/ejercicio8.cs)
@@ -74,7 +76,9 @@ Por otra parte, para solventar el problema de la orientación del cubo, se ha ap
 ![ejercicio11_12](./images/ej_11_12.gif)  
 
 ## Ejercicio 13
-En este caso hemos tenido que utilizar otras herramientas, como los Quaterniones.
+En este caso hemos tenido que utilizar otras herramientas, como los Quaterniones, 
+ para lidiar con la posición del cubo.
+
 
 [Ver script](scripts/scripts/ejercicio13.cs)
 
