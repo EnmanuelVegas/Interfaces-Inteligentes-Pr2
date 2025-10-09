@@ -1,4 +1,4 @@
-# Interfaces Inteligentes - Scripts
+# Interfaces Inteligentes - Scripts movimientos
 
 - **Enmanuel Vegas Acosta** (alu0101281698)
 - **Práctica 2**: Scripts movimientos
